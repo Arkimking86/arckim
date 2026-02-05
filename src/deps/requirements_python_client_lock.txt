@@ -10,7 +10,7 @@ google==3.0.0
     # via -r deps/requirements_python_client.in
 grpcio==1.71.0
     # via -r deps/requirements_python_client.in
-protobuf==4.25.8
+protobuf==5.29.6
     # via -r deps/requirements_python_client.in
 soupsieve==2.7
     # via beautifulsoup4
